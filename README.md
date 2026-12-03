@@ -26,8 +26,9 @@ I believe in continuous learning, practical experience, and writing clean, maint
 
 ## 🛠️ Tech Stack
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,html,css,postgres](https://skillicons.dev/icons?i=python,html,css,postgres)" /> \</p>
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,html,css,postgres" />
+</p>
 ---
 
 ## 🔥 Current Focus
@@ -42,9 +43,14 @@ I believe in continuous learning, practical experience, and writing clean, maint
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=gassimukarbobullie-max&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=gassimukarbobullie-max\&show_icons=true\&theme=tokyonight)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gassimukarbobullie-max&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=gassimukarbobullie-max\&layout=compact\&theme=tokyonight)" height="165" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=gassimukarbobullie-max&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gassimukarbobullie-max&layout=compact&theme=tokyonight" height="165" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=gassimukarbobullie-max&theme=tokyonight](https://streak-stats.demolab.com?user=gassimukarbobullie-max\&theme=tokyonight)" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=gassimukarbobullie-max&theme=tokyonight" />
+</p>
 
 ---
 
